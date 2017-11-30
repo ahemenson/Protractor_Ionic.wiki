@@ -6,6 +6,7 @@ Welcome to the Protractor_Ionic wiki!
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.6/install.sh | bash
     nvm ls-remote
     nvm install 8.9.1
+    nvm use 8.9.1
 
 ## Create Ionic Project
 
