@@ -17,7 +17,6 @@ Welcome to the Protractor_Ionic wiki!
     ionic start myIonicProject
 
 ### 3. Select a "super" layout to start project
-!https://www.flickr.com/gp/161018368@N08/k4b1hu!
 
 ### 4. First view on the project
     cd myIonicProject
