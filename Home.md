@@ -3,6 +3,7 @@ Welcome to the Protractor_Ionic wiki!
 ## Install Node LTS 8.9.1 (current version)
 
 ### 1. by NVM (Node Version Manager)
+    sudo apt-get install curl
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.6/install.sh | bash
     nvm ls-remote
     nvm install 8.9.1
