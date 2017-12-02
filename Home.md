@@ -26,6 +26,7 @@ Welcome to the Protractor_Ionic wiki!
     npm install protractor --save-dev
 
 ### 2. Install the Webdriver Manager on Ionic Project
+    npm install webdriver-manager
     npm install webdriver-manager --save-dev
 
 ### 3. Install the Jasmine
